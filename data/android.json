@@ -9,6 +9,410 @@
                 "content": {
                     "ageRating": {
                         "ageGate": {
+                            "gate": "no-gate"
+                        },
+                        "ageRating": {
+                            "ageControl": 3,
+                            "contentDescriptors": [],
+                            "interactiveElements": [],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "None"
+                    },
+                    "catalogItemId": "4ba31b3cbc5f4bc4b14d8947c77697a3",
+                    "categories": [
+                        "games/edition/base",
+                        "games/edition",
+                        "games"
+                    ],
+                    "mapping": {
+                        "slug": "car-eats-car-5-android-58d9f8"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/2e074dbebed246a8828ff0e648fa383b/car-eats-car-5-icon-zs1rl.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "Car Eats Car 5 Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/2e074dbebed246a8828ff0e648fa383b/car-eats-car-5-nqfqm.png",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download Car Eats Car 5 Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/2e074dbebed246a8828ff0e648fa383b/car-eats-car-5-1r3bn.png",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/2e074dbebed246a8828ff0e648fa383b/car-eats-car-5-1u49i.png",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 6.29
+                            },
+                            "priceDisplay": "€6.29",
+                            "purchasePayload": {
+                                "offerId": "4378ab071a9a4a9093173f7a297d92d9",
+                                "sandboxId": "e92ba279789a444fb59847664781c4e4"
+                            },
+                            "purchaseType": "Purchase"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "1.1.0",
+                        "platform": "android",
+                        "systemRequirements": [
+                            {
+                                "minimum": "282",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "205.66 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "7.0",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "Car Eats Car 5"
+                },
+                "offerId": "4378ab071a9a4a9093173f7a297d92d9",
+                "sandboxId": "e92ba279789a444fb59847664781c4e4"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
+                            "gate": "no-gate"
+                        },
+                        "ageRating": {
+                            "ageControl": 3,
+                            "contentDescriptors": [],
+                            "interactiveElements": [
+                                "In-Game Purchases"
+                            ],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "None"
+                    },
+                    "catalogItemId": "08c36e9eff5a45389c24c2ee917ceb9b",
+                    "categories": [
+                        "games/edition/base",
+                        "games/edition",
+                        "games"
+                    ],
+                    "mapping": {
+                        "slug": "max-speed-android-6c3f12"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/38111de5c7b446d5941c7e60fe790ad6/max-speed-icon-11wlf.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "Max Speed Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/38111de5c7b446d5941c7e60fe790ad6/max-speed-1u828.jpg",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download Max Speed Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/38111de5c7b446d5941c7e60fe790ad6/max-speed-4gu18.jpg",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/38111de5c7b446d5941c7e60fe790ad6/max-speed-kf0s4.jpg",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 6.29
+                            },
+                            "priceDisplay": "€6.29",
+                            "purchasePayload": {
+                                "offerId": "e5b19c5ade854d6683335735f59ea5ed",
+                                "sandboxId": "15a201248b5e44f29d16a65acee51809"
+                            },
+                            "purchaseType": "Purchase"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "1.0.900",
+                        "platform": "android",
+                        "systemRequirements": [
+                            {
+                                "minimum": "374",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "247.27 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "7.1",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "Max Speed"
+                },
+                "offerId": "e5b19c5ade854d6683335735f59ea5ed",
+                "sandboxId": "15a201248b5e44f29d16a65acee51809"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
+                            "gate": "no-gate"
+                        },
+                        "ageRating": {
+                            "ageControl": 3,
+                            "contentDescriptors": [],
+                            "interactiveElements": [
+                                "In-Game Purchases"
+                            ],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "None"
+                    },
+                    "catalogItemId": "42d42afe05b8471681b95804f94ac1ca",
+                    "categories": [
+                        "games/edition/base",
+                        "games/edition",
+                        "games"
+                    ],
+                    "mapping": {
+                        "slug": "careatscar3-android-212ef2"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cba693f1364d482f9f377e851926f176/car-eats-car-3-icon-ccv0l.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "Car Eats Car 3 Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cba693f1364d482f9f377e851926f176/car-eats-car-3-1x6ip.png",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download Car Eats Car 3 Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cba693f1364d482f9f377e851926f176/car-eats-car-3-140h2.jpg",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cba693f1364d482f9f377e851926f176/car-eats-car-3-72vgn.jpg",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 8.99
+                            },
+                            "priceDisplay": "€8.99",
+                            "purchasePayload": {
+                                "offerId": "4efcb80cf75b4216929e9e5f68498895",
+                                "sandboxId": "940ec3355169499680b712f2a66cfd5f"
+                            },
+                            "purchaseType": "Purchase"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "4.9.1",
+                        "platform": "android",
+                        "systemRequirements": [
+                            {
+                                "minimum": "220",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "154.72 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "7.0",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "Car Eats Car 3"
+                },
+                "offerId": "4efcb80cf75b4216929e9e5f68498895",
+                "sandboxId": "940ec3355169499680b712f2a66cfd5f"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
+                            "gate": "no-gate"
+                        },
+                        "ageRating": {
+                            "ageControl": 3,
+                            "contentDescriptors": [],
+                            "interactiveElements": [],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "None"
+                    },
+                    "catalogItemId": "c78673905ca84621b8cccab273659ac7",
+                    "categories": [
+                        "games",
+                        "games/edition",
+                        "games/edition/base"
+                    ],
+                    "mapping": {
+                        "slug": "a-tiny-sticker-tale-android-7c58b7"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-icon-1g4nu.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "A Tiny Sticker Tale Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-zljer.png",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download A Tiny Sticker Tale Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-snyhu.png",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-c99uy.png",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 3.59
+                            },
+                            "priceDisplay": "€3.59",
+                            "purchasePayload": {
+                                "offerId": "06efd0ae3b86484d81df987811639e07",
+                                "sandboxId": "f0f423b22ddd4b7eb6478868e96a7c4e"
+                            },
+                            "purchaseType": "Purchase"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "1.1.22",
+                        "platform": "android",
+                        "systemRequirements": [
+                            {
+                                "minimum": "700 MB",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "209.72 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "7.1",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "A Tiny Sticker Tale"
+                },
+                "offerId": "06efd0ae3b86484d81df987811639e07",
+                "sandboxId": "f0f423b22ddd4b7eb6478868e96a7c4e"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
                             "gate": "age-gate"
                         },
                         "ageRating": {
@@ -386,7 +790,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.4.1.0",
+                        "applicationVersion": "1.4.3.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -395,7 +799,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "508.74 MB",
+                                "minimum": "508.75 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -2131,7 +2535,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.0.3",
+                        "applicationVersion": "1.0.4",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -2140,7 +2544,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "312.92 MB",
+                                "minimum": "312.11 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -3039,7 +3443,9 @@
                         "ageRating": {
                             "ageControl": 3,
                             "contentDescriptors": [],
-                            "interactiveElements": [],
+                            "interactiveElements": [
+                                "Users Interact"
+                            ],
                             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
                             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
@@ -3050,7 +3456,7 @@
                     "attention": {
                         "inAppPurchases": "None"
                     },
-                    "catalogItemId": "c78673905ca84621b8cccab273659ac7",
+                    "catalogItemId": "90d19ff5dc81410399432f88e47e7c94",
                     "categories": [
                         "freegames",
                         "games/edition/base",
@@ -3058,34 +3464,34 @@
                         "games"
                     ],
                     "mapping": {
-                        "slug": "a-tiny-sticker-tale-android-7c58b7"
+                        "slug": "hidden-around-the-world-android-11f5f3"
                     },
                     "media": {
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-icon-1g4nu.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-icon-1a1nh.png",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
                         "card16x9": {
-                            "altText": "A Tiny Sticker Tale Offer",
+                            "altText": "Hidden around the World Offer",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-zljer.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-62bt4.png",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
-                            "altText": "Download A Tiny Sticker Tale Offer",
+                            "altText": "Download Hidden around the World Offer",
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-snyhu.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-rhkmw.png",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
                         "coverImage": {
                             "altText": "-",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/c6c836321fcc42629df46f057b796cc7/a-tiny-sticker-tale-c99uy.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-8thdk.png",
                             "imageType": "coverImage",
                             "width": 2560
                         }
@@ -3094,8 +3500,8 @@
                         {
                             "discount": {
                                 "discountAmountDisplay": "-100%",
-                                "discountEndDate": "2026-12-03T16:00:00.000Z",
-                                "originalPriceDisplay": "€3.59"
+                                "discountEndDate": "2026-12-10T16:00:00.000Z",
+                                "originalPriceDisplay": "€2.69"
                             },
                             "offerLifecycleState": "Release",
                             "price": {
@@ -3103,8 +3509,8 @@
                                 "decimalPrice": 0
                             },
                             "purchasePayload": {
-                                "offerId": "06efd0ae3b86484d81df987811639e07",
-                                "sandboxId": "f0f423b22ddd4b7eb6478868e96a7c4e"
+                                "offerId": "687971660625495daedc0575cbdc93f1",
+                                "sandboxId": "e8f54b457ad74180a20ae88028ae45a6"
                             },
                             "purchaseType": "Claim"
                         },
@@ -3112,27 +3518,27 @@
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
-                                "decimalPrice": 3.59
+                                "decimalPrice": 2.69
                             },
-                            "priceDisplay": "€3.59",
+                            "priceDisplay": "€2.69",
                             "purchasePayload": {
-                                "offerId": "06efd0ae3b86484d81df987811639e07",
-                                "sandboxId": "f0f423b22ddd4b7eb6478868e96a7c4e"
+                                "offerId": "687971660625495daedc0575cbdc93f1",
+                                "sandboxId": "e8f54b457ad74180a20ae88028ae45a6"
                             },
                             "purchaseType": "Purchase"
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.1.22",
+                        "applicationVersion": "1.0.5",
                         "platform": "android",
                         "systemRequirements": [
                             {
-                                "minimum": "700 MB",
+                                "minimum": "1200 MB",
                                 "requirementType": "InstallSize",
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "209.72 MB",
+                                "minimum": "331.87 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -3143,113 +3549,10 @@
                             }
                         ]
                     },
-                    "title": "A Tiny Sticker Tale"
+                    "title": "Hidden around the World"
                 },
-                "offerId": "06efd0ae3b86484d81df987811639e07",
-                "sandboxId": "f0f423b22ddd4b7eb6478868e96a7c4e"
-            },
-            {
-                "content": {
-                    "ageRating": {
-                        "ageGate": {
-                            "gate": "age-gate"
-                        },
-                        "ageRating": {
-                            "ageControl": 16,
-                            "contentDescriptors": [],
-                            "interactiveElements": [
-                                "Users Interact",
-                                "In-Game Purchases (Includes Random Items)"
-                            ],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_16_192_192x192-da60f0bd1fe7cb1ac9d8a8bd5168ea96",
-                            "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-16_435x530-65760d498ce28374fb7ca3258ee1440c",
-                            "title": "PEGI 16"
-                        },
-                        "ratingType": "AgeRating"
-                    },
-                    "attention": {
-                        "inAppPurchases": "MaybeIncludesInAppPurchases"
-                    },
-                    "catalogItemId": "fa311c526d554653a025da7f52ec5a8c",
-                    "categories": [
-                        "freegames",
-                        "games",
-                        "games/edition",
-                        "games/edition/base"
-                    ],
-                    "mapping": {
-                        "slug": "firestone-online-idle-rpg-android-fb0ce6"
-                    },
-                    "media": {
-                        "appIcon": {
-                            "altText": "-",
-                            "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-icon-gbxey.png",
-                            "imageType": "ProductIcon",
-                            "width": 512
-                        },
-                        "card16x9": {
-                            "altText": "Firestone Online Idle RPG Offer",
-                            "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1r824.jpg",
-                            "imageType": "OfferImageWide",
-                            "width": 2560
-                        },
-                        "card3x4": {
-                            "altText": "Download Firestone Online Idle RPG Offer",
-                            "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-4rir6.jpg",
-                            "imageType": "OfferImageTall",
-                            "width": 1200
-                        },
-                        "coverImage": {
-                            "altText": "-",
-                            "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-9o6ib.jpg",
-                            "imageType": "coverImage",
-                            "width": 2560
-                        }
-                    },
-                    "purchase": [
-                        {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0
-                            },
-                            "purchasePayload": {
-                                "offerId": "079984d920864c7bb9f0c5f3c066907c",
-                                "sandboxId": "bda8d2133655435982b9118972792328"
-                            },
-                            "purchaseType": "Claim"
-                        }
-                    ],
-                    "systemSpecs": {
-                        "applicationVersion": "3.67",
-                        "platform": "android",
-                        "systemRequirements": [
-                            {
-                                "minimum": "300mb",
-                                "requirementType": "InstallSize",
-                                "title": "Installation size"
-                            },
-                            {
-                                "minimum": "354.80 MB",
-                                "requirementType": "DownloadSize",
-                                "title": "Download size"
-                            },
-                            {
-                                "minimum": "7.0",
-                                "requirementType": "OS",
-                                "title": "OS version"
-                            }
-                        ]
-                    },
-                    "title": "Firestone – Idle Clicker Online RPG"
-                },
-                "offerId": "079984d920864c7bb9f0c5f3c066907c",
-                "sandboxId": "bda8d2133655435982b9118972792328"
+                "offerId": "687971660625495daedc0575cbdc93f1",
+                "sandboxId": "e8f54b457ad74180a20ae88028ae45a6"
             }
         ],
         "size": "large",
@@ -4171,7 +4474,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "12.1.1.9",
+                        "applicationVersion": "12.1.1.10",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -4180,7 +4483,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "620.95 MB",
+                                "minimum": "622.43 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -5643,7 +5946,9 @@
                         "ageRating": {
                             "ageControl": 3,
                             "contentDescriptors": [],
-                            "interactiveElements": [],
+                            "interactiveElements": [
+                                "In-Game Purchases"
+                            ],
                             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
                             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
@@ -5695,24 +6000,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-34%",
-                                "discountEndDate": "2026-12-01T15:00:00.000Z",
-                                "originalPriceDisplay": "€1.79"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 1.19
-                            },
-                            "priceDisplay": "€1.19",
-                            "purchasePayload": {
-                                "offerId": "c08921c278d84aa1ac34abf14855d718",
-                                "sandboxId": "deb3694fa4984813bc214341d187fd93"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -5727,7 +6014,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "3.1",
+                        "applicationVersion": "4.1",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -5736,12 +6023,12 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "193.47 MB",
+                                "minimum": "193.79 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "6.0",
+                                "minimum": "7.0",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
@@ -6213,24 +6500,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-50%",
-                                "discountEndDate": "2026-12-01T15:00:00.000Z",
-                                "originalPriceDisplay": "€5.39"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "e427b24483d2461e8ea2af4deebea32d",
-                                "sandboxId": "0558e58003aa447a8ace48c3a0d53b54"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -7059,7 +7328,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "0.61",
+                        "applicationVersion": "0.62",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -7068,7 +7337,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "519.86 MB",
+                                "minimum": "522.58 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -8879,7 +9148,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "9.0.8",
+                        "applicationVersion": "9.1.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -8888,7 +9157,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "256.07 MB",
+                                "minimum": "258.41 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -10605,7 +10874,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "12.09.0",
+                        "applicationVersion": "12.10.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -10614,7 +10883,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "390.71 MB",
+                                "minimum": "392.59 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -12263,7 +12532,9 @@
                         "ageRating": {
                             "ageControl": 3,
                             "contentDescriptors": [],
-                            "interactiveElements": [],
+                            "interactiveElements": [
+                                "In-Game Purchases (Includes Random Items)"
+                            ],
                             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
                             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
@@ -12315,24 +12586,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-50%",
-                                "discountEndDate": "2026-12-01T15:00:00.000Z",
-                                "originalPriceDisplay": "€1.79"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.89
-                            },
-                            "priceDisplay": "€0.89",
-                            "purchasePayload": {
-                                "offerId": "b44a8cbb2f774fbeb7f9f71cdc50d90b",
-                                "sandboxId": "4ff8a9b45e4444b4a4be8f0290da9400"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -12347,7 +12600,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.7",
+                        "applicationVersion": "2.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -12356,12 +12609,12 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "148.95 MB",
+                                "minimum": "147.67 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "6.0",
+                                "minimum": "7.0",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
@@ -12686,7 +12939,9 @@
                         "ageRating": {
                             "ageControl": 3,
                             "contentDescriptors": [],
-                            "interactiveElements": [],
+                            "interactiveElements": [
+                                "In-Game Purchases"
+                            ],
                             "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
                             "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
@@ -12752,7 +13007,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "2.0",
+                        "applicationVersion": "3.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -12761,12 +13016,12 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "134.49 MB",
+                                "minimum": "134.53 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "6.0",
+                                "minimum": "7.0",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
@@ -13857,6 +14112,24 @@
                     },
                     "purchase": [
                         {
+                            "discount": {
+                                "discountAmountDisplay": "-95%",
+                                "discountEndDate": "2026-12-16T15:59:00.000Z",
+                                "originalPriceDisplay": "€4.99"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0.24
+                            },
+                            "priceDisplay": "€0.24",
+                            "purchasePayload": {
+                                "offerId": "108fd31a4cec4d44bc3b69f666d2af82",
+                                "sandboxId": "195babba4ee143cab291ed109668d10d"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -13960,24 +14233,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-67%",
-                                "discountEndDate": "2026-12-02T15:59:00.000Z",
-                                "originalPriceDisplay": "€2.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.98
-                            },
-                            "priceDisplay": "€0.98",
-                            "purchasePayload": {
-                                "offerId": "b173757d7b4a429a9fcf97a15c38fc8c",
-                                "sandboxId": "36a6893d17254a028b35ba5414f1cd1c"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -14594,6 +14849,24 @@
                     },
                     "purchase": [
                         {
+                            "discount": {
+                                "discountAmountDisplay": "-67%",
+                                "discountEndDate": "2026-12-16T15:59:00.000Z",
+                                "originalPriceDisplay": "€2.99"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0.98
+                            },
+                            "priceDisplay": "€0.98",
+                            "purchasePayload": {
+                                "offerId": "c0c571041fd94e158a5b4f9d96753f6d",
+                                "sandboxId": "de6432ac525d47c8a2e649e4a75a3078"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -15102,6 +15375,24 @@
                     },
                     "purchase": [
                         {
+                            "discount": {
+                                "discountAmountDisplay": "-50%",
+                                "discountEndDate": "2026-12-16T15:59:00.000Z",
+                                "originalPriceDisplay": "€4.99"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 2.49
+                            },
+                            "priceDisplay": "€2.49",
+                            "purchasePayload": {
+                                "offerId": "65911169d003481da9bde64e54be5ffc",
+                                "sandboxId": "438f0dfdc1a2432b99005457b60e319f"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -15594,14 +15885,14 @@
                         "card16x9": {
                             "altText": "Idle Champions of the Forgotten Realms Offer",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-1vqzj.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-oeouw.png",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
                             "altText": "Download Idle Champions of the Forgotten Realms Offer",
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-g1gmt.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/a53f91e55c6840018cb5de0b204f1ad9/idle-champions-of-the-forgotten-realms-ux73t.png",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
@@ -15628,7 +15919,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.658",
+                        "applicationVersion": "1.659.1",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -15637,7 +15928,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "197.02 MB",
+                                "minimum": "197.19 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -17178,24 +17469,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-75%",
-                                "discountEndDate": "2026-12-02T15:59:00.000Z",
-                                "originalPriceDisplay": "€3.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.99
-                            },
-                            "priceDisplay": "€0.99",
-                            "purchasePayload": {
-                                "offerId": "8617449b0ef64fd29f4b8a7401f7ceb8",
-                                "sandboxId": "66ab6672b313434e9ab6ba7c36ec7d3e"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -17400,24 +17673,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-75%",
-                                "discountEndDate": "2026-12-02T15:59:00.000Z",
-                                "originalPriceDisplay": "€3.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.99
-                            },
-                            "priceDisplay": "€0.99",
-                            "purchasePayload": {
-                                "offerId": "d1c9d4af7b564b1eaf0e18543c3538d4",
-                                "sandboxId": "1b08b1c0ee0947908e85dc9808a16779"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -17521,6 +17776,24 @@
                         }
                     },
                     "purchase": [
+                        {
+                            "discount": {
+                                "discountAmountDisplay": "-95%",
+                                "discountEndDate": "2026-12-16T15:59:00.000Z",
+                                "originalPriceDisplay": "€2.99"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0.14
+                            },
+                            "priceDisplay": "€0.14",
+                            "purchasePayload": {
+                                "offerId": "66e8ded38efe434c9a2e28c2aab33d99",
+                                "sandboxId": "75184e746fee49fd9b2928ea79ef1454"
+                            },
+                            "purchaseType": "Purchase"
+                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -18137,24 +18410,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-02T15:59:00.000Z",
-                                "originalPriceDisplay": "€9.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.99
-                            },
-                            "priceDisplay": "€2.99",
-                            "purchasePayload": {
-                                "offerId": "b3dd256651474eae8210266733d2df0a",
-                                "sandboxId": "0017cfe7374b4c16a42859241b3dfe94"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -19077,19 +19332,6 @@
                     },
                     "purchase": [
                         {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 6.29
-                            },
-                            "priceDisplay": "€6.29",
-                            "purchasePayload": {
-                                "offerId": "1228d7af0cd34ceb8579a0c5d4802e54",
-                                "sandboxId": "d55b1ce868af425e9631c2d46c074ab9"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "discount": {
                                 "discountAmountDisplay": "-90%",
                                 "discountEndDate": "2026-12-14T23:00:00.000Z",
@@ -19324,7 +19566,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "57.2",
+                        "applicationVersion": "58.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -19333,12 +19575,12 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "199.89 MB",
+                                "minimum": "164.88 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "9",
+                                "minimum": "8.0.0",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
@@ -19723,24 +19965,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-75%",
-                                "discountEndDate": "2026-12-02T15:59:00.000Z",
-                                "originalPriceDisplay": "€7.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 1.99
-                            },
-                            "priceDisplay": "€1.99",
-                            "purchasePayload": {
-                                "offerId": "6f7428ec61224e17bc23866e08817e67",
-                                "sandboxId": "f5e1592d41da4d7aaf31cc5379a1b5dd"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -19856,7 +20080,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "2.37.0",
+                        "applicationVersion": "2.38.0",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -19865,7 +20089,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "231.36 MB",
+                                "minimum": "231.40 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -20609,6 +20833,24 @@
                     },
                     "purchase": [
                         {
+                            "discount": {
+                                "discountAmountDisplay": "-95%",
+                                "discountEndDate": "2026-12-16T15:59:00.000Z",
+                                "originalPriceDisplay": "€7.99"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0.39
+                            },
+                            "priceDisplay": "€0.39",
+                            "purchasePayload": {
+                                "offerId": "ed5b79630abd4a3ba1ec55cbe1a7fa27",
+                                "sandboxId": "6e7faac262f04035aeb848e660b2d18c"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -20851,6 +21093,108 @@
                 },
                 "offerId": "96efce94353744ffb2c279e882297999",
                 "sandboxId": "5c59642227a2412fb38f324d1772914e"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
+                            "gate": "age-gate"
+                        },
+                        "ageRating": {
+                            "ageControl": 16,
+                            "contentDescriptors": [],
+                            "interactiveElements": [
+                                "Users Interact",
+                                "In-Game Purchases (Includes Random Items)"
+                            ],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_16_192_192x192-da60f0bd1fe7cb1ac9d8a8bd5168ea96",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-16_435x530-65760d498ce28374fb7ca3258ee1440c",
+                            "title": "PEGI 16"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "MaybeIncludesInAppPurchases"
+                    },
+                    "catalogItemId": "fa311c526d554653a025da7f52ec5a8c",
+                    "categories": [
+                        "games",
+                        "games/edition",
+                        "games/edition/base"
+                    ],
+                    "mapping": {
+                        "slug": "firestone-online-idle-rpg-android-fb0ce6"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-icon-gbxey.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "Firestone Online Idle RPG Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1lb1g.jpg",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download Firestone Online Idle RPG Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-igasv.jpg",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-9o6ib.jpg",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0
+                            },
+                            "purchasePayload": {
+                                "offerId": "079984d920864c7bb9f0c5f3c066907c",
+                                "sandboxId": "bda8d2133655435982b9118972792328"
+                            },
+                            "purchaseType": "Claim"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "3.67",
+                        "platform": "android",
+                        "systemRequirements": [
+                            {
+                                "minimum": "300mb",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "354.80 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "7.0",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "Firestone – Idle Clicker Online RPG"
+                },
+                "offerId": "079984d920864c7bb9f0c5f3c066907c",
+                "sandboxId": "bda8d2133655435982b9118972792328"
             },
             {
                 "content": {
@@ -21226,24 +21570,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-90%",
-                                "discountEndDate": "2026-12-02T23:00:00.000Z",
-                                "originalPriceDisplay": "€6.29"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.62
-                            },
-                            "priceDisplay": "€0.62",
-                            "purchasePayload": {
-                                "offerId": "0f124601704d4baa9c7e76657507e700",
-                                "sandboxId": "601b5944b71c478fa38f18f36de45bf0"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -22361,24 +22687,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-01T16:00:00.000Z",
-                                "originalPriceDisplay": "€8.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "cad60147793941f4a2c39ac9cd0a2a83",
-                                "sandboxId": "9fce8233852f4940acde233a87bb41ce"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -22576,24 +22884,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-01T16:00:00.000Z",
-                                "originalPriceDisplay": "€8.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "88e0eaf3f246473fb93268aa2d972afc",
-                                "sandboxId": "ab2f9078bcb04065a5c6c2fede9cb3b0"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -22688,24 +22978,6 @@
                     },
                     "purchase": [
                         {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-01T16:00:00.000Z",
-                                "originalPriceDisplay": "€8.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "d45ac5bfdc9e4d419315453462f5981c",
-                                "sandboxId": "c2c90c5ed3fb4c3280a337f31f79f498"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
@@ -22799,24 +23071,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-01T16:00:00.000Z",
-                                "originalPriceDisplay": "€8.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "a0ac96f2e76b4ff790fd53f048749cb8",
-                                "sandboxId": "c22a84689e1a4ad083b2b4ba0ee396f4"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
@@ -23121,24 +23375,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "discount": {
-                                "discountAmountDisplay": "-70%",
-                                "discountEndDate": "2026-12-01T16:00:00.000Z",
-                                "originalPriceDisplay": "€2.99"
-                            },
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0.89
-                            },
-                            "priceDisplay": "€0.89",
-                            "purchasePayload": {
-                                "offerId": "b48a0d254d734394868ae9097d8745b9",
-                                "sandboxId": "5cc532cf18ec4142878420c2969560ea"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
