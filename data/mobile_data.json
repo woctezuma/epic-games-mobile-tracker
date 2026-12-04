@@ -4145,6 +4145,62 @@
         "store_url": "<https://store.epicgames.com/product/monument-valley-2-android-b21888>",
         "title": "Monument Valley 2"
     },
+    "1-e8f54b457ad74180a20ae88028ae45a6-687971660625495daedc0575cbdc93f1": {
+        "age_control": 3,
+        "catalog_item_id": "90d19ff5dc81410399432f88e47e7c94",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-e8f54b457ad74180a20ae88028ae45a6-687971660625495daedc0575cbdc93f1>",
+        "content_descriptors": [],
+        "current_price": "0",
+        "discount": "-100%",
+        "download_size": "331.87 MB",
+        "end_date": "2026-12-10T16:00:00.000Z",
+        "in_app_purchases": false,
+        "install_size": "1200 MB",
+        "interactive_elements": [
+            "Users Interact"
+        ],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-rhkmw.png",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-62bt4.png",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-icon-1a1nh.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-8thdk.png"
+        },
+        "offer_id": "687971660625495daedc0575cbdc93f1",
+        "original_price": "2.69",
+        "platform": "android",
+        "sandbox_id": "e8f54b457ad74180a20ae88028ae45a6",
+        "slug": "hidden-around-the-world-android-11f5f3",
+        "store_url": "<https://store.epicgames.com/product/hidden-around-the-world-android-11f5f3>",
+        "title": "Hidden around the World"
+    },
+    "1-e8f54b457ad74180a20ae88028ae45a6-f05bd7e1335c4070887bd44aec604da2": {
+        "age_control": 3,
+        "catalog_item_id": "b0c3bba51f6e499bad29db7a96fbda11",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-e8f54b457ad74180a20ae88028ae45a6-f05bd7e1335c4070887bd44aec604da2>",
+        "content_descriptors": [],
+        "current_price": "0",
+        "discount": "-100%",
+        "download_size": "331.87 MB",
+        "end_date": "2026-12-10T16:00:00.000Z",
+        "in_app_purchases": false,
+        "install_size": "1200 MB",
+        "interactive_elements": [
+            "Users Interact"
+        ],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-1ij9w.png",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-16zja.png",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-icon-1a1nh.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/cdf1c3552b43498c90edd711d6808ea1/hidden-around-the-world-8thdk.png"
+        },
+        "offer_id": "f05bd7e1335c4070887bd44aec604da2",
+        "original_price": "2.69",
+        "platform": "ios",
+        "sandbox_id": "e8f54b457ad74180a20ae88028ae45a6",
+        "slug": "hidden-around-the-world-ios-4d0b8c",
+        "store_url": "<https://store.epicgames.com/product/hidden-around-the-world-ios-4d0b8c>",
+        "title": "Hidden around the World"
+    },
     "1-f0f423b22ddd4b7eb6478868e96a7c4e-06efd0ae3b86484d81df987811639e07": {
         "age_control": 3,
         "catalog_item_id": "c78673905ca84621b8cccab273659ac7",
