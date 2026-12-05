@@ -2900,26 +2900,26 @@
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_F_Android_AppIcon_512x512_512x512-289f1f6dc4de4db9b13603ca65b57505",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
                         "card16x9": {
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_43-00_MSEE_KeyArt_FN_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-b5d9088b668c40dcbc7846c151e23101",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_KeyArt_FN_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-2897ee1ba94e4e43a2855cf5d889279c",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_43-00_MSEE_KeyArt_FN_EGS_Launcher_Blade_1200x1600_1200x1600-3bdf3ada804d4b0e848268595527bed0",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_KeyArt_FN_EGS_Launcher_Blade_1200x1600_1200x1600-12e5b7d3bfd1454c88704c4156b9fb74",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
                         "coverImage": {
                             "altText": "-",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_43-00_MSEE_KeyArt_FN_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-1d6bed6328114f7fb107d29a4bb3cf3d",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_KeyArt_FN_Logo_EGS_Launcher_Blade_2560x1440_2560x1440-2897ee1ba94e4e43a2855cf5d889279c",
                             "imageType": "coverImage",
                             "width": 2560
                         }
@@ -3187,7 +3187,7 @@
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_F_Android_AppIcon_512x512_512x512-289f1f6dc4de4db9b13603ca65b57505",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
@@ -3280,7 +3280,7 @@
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_F_Android_AppIcon_512x512_512x512-289f1f6dc4de4db9b13603ca65b57505",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
@@ -3340,99 +3340,6 @@
                             "gate": "no-gate"
                         },
                         "ageRating": {
-                            "ageControl": 12,
-                            "contentDescriptors": [
-                                "Moderate Violence"
-                            ],
-                            "interactiveElements": [
-                                "Users Interact"
-                            ],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
-                            "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-12_436x530-0cd1f06607086f3cc1bc2b8643f21b0a",
-                            "title": "PEGI 12"
-                        },
-                        "ratingType": "AgeRating"
-                    },
-                    "attention": {
-                        "inAppPurchases": "None"
-                    },
-                    "catalogItemId": "",
-                    "categories": [
-                        "games",
-                        "games/experience",
-                        "applications"
-                    ],
-                    "mapping": {
-                        "slug": "fortnite--og"
-                    },
-                    "media": {
-                        "appIcon": {
-                            "altText": "-",
-                            "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
-                            "imageType": "ProductIcon",
-                            "width": 512
-                        },
-                        "card16x9": {
-                            "altText": "",
-                            "height": 1440,
-                            "imageSrc": "https://cdn2.unrealengine.com/en-fn-og-42-10-c1sx-egs-launcher-blade-2560x1440-2560x1440-319ff81b274e.jpg",
-                            "imageType": "OfferImageWide",
-                            "width": 2560
-                        },
-                        "card3x4": {
-                            "altText": "",
-                            "height": 1600,
-                            "imageSrc": "https://cdn2.unrealengine.com/en-fn-og-42-10-c1sx-egs-launcher-blade-1200x1600-1200x1600-6e74a083a5cd.jpg",
-                            "imageType": "OfferImageTall",
-                            "width": 1200
-                        },
-                        "coverImage": {
-                            "altText": "",
-                            "height": 1440,
-                            "imageSrc": "https://cdn2.unrealengine.com/en-fn-og-42-10-c1sx-egs-launcher-blade-2560x1440-2560x1440-319ff81b274e.jpg",
-                            "imageType": "OfferImageWide",
-                            "width": 2560
-                        }
-                    },
-                    "purchase": [
-                        {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 0
-                            },
-                            "purchasePayload": {
-                                "offerId": "7cd2729e801b44d2bfe029020ddd6bc8",
-                                "sandboxId": "fn"
-                            },
-                            "purchaseType": "Claim"
-                        }
-                    ],
-                    "systemSpecs": {
-                        "platform": "ios",
-                        "systemRequirements": [
-                            {
-                                "minimum": "12.0",
-                                "recommended": "",
-                                "requirementType": "OS",
-                                "title": "OS version"
-                            }
-                        ]
-                    },
-                    "title": "Fortnite OG"
-                },
-                "offerId": "7cd2729e801b44d2bfe029020ddd6bc8",
-                "sandboxId": "fn"
-            },
-            {
-                "content": {
-                    "ageRating": {
-                        "ageGate": {
-                            "gate": "no-gate"
-                        },
-                        "ageRating": {
                             "ageControl": 3,
                             "contentDescriptors": [
                                 "Violence",
@@ -3462,7 +3369,7 @@
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_F_Android_AppIcon_512x512_512x512-289f1f6dc4de4db9b13603ca65b57505",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
@@ -3554,7 +3461,7 @@
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/fnbr_app-icon_hypewhale_11-4_512x512_512x512-1d80c5d9dedb4c34ad1db17bd8805e13",
+                            "imageSrc": "https://cdn1.epicgames.com/offer/fn/FNBR_44-00_C8S1_F_Android_AppIcon_512x512_512x512-289f1f6dc4de4db9b13603ca65b57505",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
