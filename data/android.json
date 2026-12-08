@@ -7436,7 +7436,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "1.18.2",
+                        "applicationVersion": "1.19.2",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -7445,7 +7445,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "219.78 MB",
+                                "minimum": "220.09 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
@@ -19473,7 +19473,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "58.0",
+                        "applicationVersion": "58.1",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -19482,7 +19482,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "164.88 MB",
+                                "minimum": "164.92 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
