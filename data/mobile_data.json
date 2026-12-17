@@ -2127,6 +2127,62 @@
         "store_url": "<https://store.epicgames.com/product/teacup-android-b71c0e>",
         "title": "Teacup"
     },
+    "1-83a179f69bab4e2c83b8fc9b09c23f07-59a231ed4c69473aad44e93d2b984ad1": {
+        "age_control": 12,
+        "catalog_item_id": "9a70ec801d78403ba718da7c787b2c6c",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-83a179f69bab4e2c83b8fc9b09c23f07-59a231ed4c69473aad44e93d2b984ad1>",
+        "content_descriptors": [
+            "Moderate Violence"
+        ],
+        "current_price": "0",
+        "discount": null,
+        "download_size": "570 MB",
+        "end_date": null,
+        "in_app_purchases": true,
+        "install_size": "873 MB",
+        "interactive_elements": [],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-fv08o.jpg",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-1t91t.jpg",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-icon-nrxce.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-op7aj.jpg"
+        },
+        "offer_id": "59a231ed4c69473aad44e93d2b984ad1",
+        "original_price": "0",
+        "platform": "ios",
+        "sandbox_id": "83a179f69bab4e2c83b8fc9b09c23f07",
+        "slug": "the-dark-meadow-ios-ec424d",
+        "store_url": "<https://store.epicgames.com/product/the-dark-meadow-ios-ec424d>",
+        "title": "The Dark Meadow"
+    },
+    "1-83a179f69bab4e2c83b8fc9b09c23f07-ee3b1ca0d44f45fb8bb4bd5474e13103": {
+        "age_control": 12,
+        "catalog_item_id": "e224fa6a56c947368af9e52a19c11874",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-83a179f69bab4e2c83b8fc9b09c23f07-ee3b1ca0d44f45fb8bb4bd5474e13103>",
+        "content_descriptors": [
+            "Moderate Violence"
+        ],
+        "current_price": "0",
+        "discount": null,
+        "download_size": "1.17 GB",
+        "end_date": null,
+        "in_app_purchases": true,
+        "install_size": "2.40 GB",
+        "interactive_elements": [],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-1ib2n.jpg",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-3r302.jpg",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-icon-nrxce.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-op7aj.jpg"
+        },
+        "offer_id": "ee3b1ca0d44f45fb8bb4bd5474e13103",
+        "original_price": "0",
+        "platform": "android",
+        "sandbox_id": "83a179f69bab4e2c83b8fc9b09c23f07",
+        "slug": "the-dark-meadow-android-a2569a",
+        "store_url": "<https://store.epicgames.com/product/the-dark-meadow-android-a2569a>",
+        "title": "The Dark Meadow"
+    },
     "1-87375f89fc4c4c7a8c681cf21febee06-b27e3f1c1d2b43fd8b1e9bf67243d837": {
         "age_control": 12,
         "catalog_item_id": "ab26c2496120437daa3e9237edba6c41",
