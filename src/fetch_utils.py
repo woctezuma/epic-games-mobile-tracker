@@ -94,10 +94,19 @@ def fetch_data_for_platform(
         scraper=scraper,
     )
 
+    page_count = paging.get("count")
+    if (
+        not isinstance(page_count, int)
+        or isinstance(page_count, bool)
+        or page_count <= 0
+    ):
+        msg = f"Invalid pagination count for {platform}: {page_count!r}"
+        raise RuntimeError(msg)
+
     for start_index in range(
-        paging["start"] + paging["count"],
+        paging["start"] + page_count,
         paging["total"],
-        paging["count"],
+        page_count,
     ):
         print(f"Fetching data for {platform} starting at index {start_index}")
         new_data, _ = fetch_data_for_platform_and_start_index(

@@ -28,6 +28,7 @@ def post_message_to_discord(
             json=json_data,
             timeout=TIMEOUT_IN_SECONDS,
         )
+        response.raise_for_status()
 
     return response
 

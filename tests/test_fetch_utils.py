@@ -8,6 +8,8 @@ import requests
 from src import fetch_utils
 from src.fetch_utils import (
     MAX_ATTEMPTS,
+    fetch_data_for_every_platform,
+    fetch_data_for_platform,
     fetch_data_for_platform_and_start_index,
     get_default_params,
 )
@@ -120,3 +122,40 @@ def test_fetch_raises_after_max_attempts(monkeypatch: pytest.MonkeyPatch) -> Non
             scraper=as_scraper(scraper),
         )
     assert scraper.calls == MAX_ATTEMPTS
+
+
+@pytest.mark.parametrize("count", [0, -1, 1.5, "10", None, True])
+def test_fetch_rejects_invalid_page_count(count: object) -> None:
+    payload = make_payload()
+    payload["paging"]["count"] = count
+    scraper = FakeScraper([FakeResponse(payload)])
+
+    with pytest.raises(RuntimeError, match="Invalid pagination count"):
+        fetch_data_for_platform(
+            "android",
+            scraper=as_scraper(scraper),
+            save_to_disk=False,
+        )
+
+    assert scraper.calls == 1
+
+
+def test_fetch_every_platform_propagates_platform_failure(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    calls: list[str] = []
+
+    def fake_fetch(platform: str, _scraper: object) -> list:
+        calls.append(platform)
+        if platform == "ios":
+            msg = "iOS failed"
+            raise RuntimeError(msg)
+        return [{"platform": platform}]
+
+    monkeypatch.setattr(fetch_utils.cloudscraper, "create_scraper", lambda: object())
+    monkeypatch.setattr(fetch_utils, "fetch_data_for_platform", fake_fetch)
+
+    with pytest.raises(RuntimeError, match="iOS failed"):
+        fetch_data_for_every_platform()
+
+    assert calls == ["android", "ios"]
