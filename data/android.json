@@ -6809,7 +6809,7 @@
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "12.1.1.10",
+                        "applicationVersion": "12.2.1.1",
                         "platform": "android",
                         "systemRequirements": [
                             {
@@ -6818,7 +6818,7 @@
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "622.43 MB",
+                                "minimum": "605.17 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
