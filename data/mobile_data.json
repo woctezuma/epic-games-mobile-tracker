@@ -2451,6 +2451,58 @@
         "store_url": "<https://store.epicgames.com/product/beholder-conductor-ios-fd106a>",
         "title": "Beholder: Conductor"
     },
+    "1-92e8ff0ca9bb421c831dc0f6fc8ef54d-15d53b9f937346e8b7234904b5bc67d1": {
+        "age_control": 3,
+        "catalog_item_id": "8a7f8299987a4c3cae5add3a31337678",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-92e8ff0ca9bb421c831dc0f6fc8ef54d-15d53b9f937346e8b7234904b5bc67d1>",
+        "content_descriptors": [],
+        "current_price": "0",
+        "discount": "-100%",
+        "download_size": "698.75 MB",
+        "end_date": "2026-12-31T16:00:00.000Z",
+        "in_app_purchases": false,
+        "install_size": "750 MB",
+        "interactive_elements": [],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1vpfs.jpg",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ub8o9.jpg",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png"
+        },
+        "offer_id": "15d53b9f937346e8b7234904b5bc67d1",
+        "original_price": "4.49",
+        "platform": "android",
+        "sandbox_id": "92e8ff0ca9bb421c831dc0f6fc8ef54d",
+        "slug": "calico-android-83faf9",
+        "store_url": "<https://store.epicgames.com/product/calico-android-83faf9>",
+        "title": "Calico"
+    },
+    "1-92e8ff0ca9bb421c831dc0f6fc8ef54d-4a9e3a44a5f6484787e2a130af94d383": {
+        "age_control": 3,
+        "catalog_item_id": "bf310228a2054514b9ae6294028372e3",
+        "checkout_url": "<https://store.epicgames.com/purchase?offers=1-92e8ff0ca9bb421c831dc0f6fc8ef54d-4a9e3a44a5f6484787e2a130af94d383>",
+        "content_descriptors": [],
+        "current_price": "0",
+        "discount": "-100%",
+        "download_size": "643 MB",
+        "end_date": "2026-12-31T16:00:00.000Z",
+        "in_app_purchases": false,
+        "install_size": "1.56 GB",
+        "interactive_elements": [],
+        "media": {
+            "OfferImageTall": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1yvrt.jpg",
+            "OfferImageWide": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ke6vv.jpg",
+            "ProductIcon": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
+            "coverImage": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png"
+        },
+        "offer_id": "4a9e3a44a5f6484787e2a130af94d383",
+        "original_price": "4.49",
+        "platform": "ios",
+        "sandbox_id": "92e8ff0ca9bb421c831dc0f6fc8ef54d",
+        "slug": "calico-ios-868e00",
+        "store_url": "<https://store.epicgames.com/product/calico-ios-868e00>",
+        "title": "Calico"
+    },
     "1-969bbfac9e7840a986c1d594ccd55c01-249ee1e9a6154d5eb88f29a6830b6c57": {
         "age_control": 3,
         "catalog_item_id": "5d81e17e9de846a0b6fe4615a19df3a3",
