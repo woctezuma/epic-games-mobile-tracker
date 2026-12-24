@@ -112,6 +112,107 @@
                             "gate": "no-gate"
                         },
                         "ageRating": {
+                            "ageControl": 12,
+                            "contentDescriptors": [
+                                "Moderate Violence"
+                            ],
+                            "interactiveElements": [],
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
+                            "ratingSystem": "PEGI",
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-12_436x530-0cd1f06607086f3cc1bc2b8643f21b0a",
+                            "title": "PEGI 12"
+                        },
+                        "ratingType": "AgeRating"
+                    },
+                    "attention": {
+                        "inAppPurchases": "MaybeIncludesInAppPurchases"
+                    },
+                    "catalogItemId": "9a70ec801d78403ba718da7c787b2c6c",
+                    "categories": [
+                        "games",
+                        "games/edition",
+                        "games/edition/base"
+                    ],
+                    "mapping": {
+                        "slug": "the-dark-meadow-ios-ec424d"
+                    },
+                    "media": {
+                        "appIcon": {
+                            "altText": "-",
+                            "height": 512,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-icon-nrxce.png",
+                            "imageType": "ProductIcon",
+                            "width": 512
+                        },
+                        "card16x9": {
+                            "altText": "The Dark Meadow Offer",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-1t91t.jpg",
+                            "imageType": "OfferImageWide",
+                            "width": 2560
+                        },
+                        "card3x4": {
+                            "altText": "Download The Dark Meadow Offer",
+                            "height": 1600,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-fv08o.jpg",
+                            "imageType": "OfferImageTall",
+                            "width": 1200
+                        },
+                        "coverImage": {
+                            "altText": "-",
+                            "height": 1440,
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-op7aj.jpg",
+                            "imageType": "coverImage",
+                            "width": 2560
+                        }
+                    },
+                    "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 0
+                            },
+                            "purchasePayload": {
+                                "offerId": "59a231ed4c69473aad44e93d2b984ad1",
+                                "sandboxId": "83a179f69bab4e2c83b8fc9b09c23f07"
+                            },
+                            "purchaseType": "Claim"
+                        }
+                    ],
+                    "systemSpecs": {
+                        "applicationVersion": "4.23.56",
+                        "platform": "ios",
+                        "systemRequirements": [
+                            {
+                                "minimum": "873 MB",
+                                "requirementType": "InstallSize",
+                                "title": "Installation size"
+                            },
+                            {
+                                "minimum": "570 MB",
+                                "requirementType": "DownloadSize",
+                                "title": "Download size"
+                            },
+                            {
+                                "minimum": "15.6",
+                                "requirementType": "OS",
+                                "title": "OS version"
+                            }
+                        ]
+                    },
+                    "title": "The Dark Meadow"
+                },
+                "offerId": "59a231ed4c69473aad44e93d2b984ad1",
+                "sandboxId": "83a179f69bab4e2c83b8fc9b09c23f07"
+            },
+            {
+                "content": {
+                    "ageRating": {
+                        "ageGate": {
+                            "gate": "no-gate"
+                        },
+                        "ageRating": {
                             "ageControl": 7,
                             "contentDescriptors": [
                                 "Mild Violence"
@@ -1007,7 +1108,19 @@
                 },
                 "offerId": "dc340ec5722e417dbaa43604e08a0d0a",
                 "sandboxId": "ef7eb6d72811422d93068532f9047d5f"
-            },
+            }
+        ],
+        "size": "xLarge",
+        "title": "",
+        "topicId": "mobile-ios-carousel",
+        "type": "featured"
+    },
+    {
+        "link": {
+            "linkText": "home page",
+            "src": "/"
+        },
+        "offers": [
             {
                 "content": {
                     "ageRating": {
@@ -1107,19 +1220,7 @@
                 },
                 "offerId": "e3ed1dfc5ae34fb8bbf8f9fb8d5ac376",
                 "sandboxId": "02d659f31e1c43a78c43fd9fd9edc089"
-            }
-        ],
-        "size": "xLarge",
-        "title": "",
-        "topicId": "mobile-ios-carousel",
-        "type": "featured"
-    },
-    {
-        "link": {
-            "linkText": "home page",
-            "src": "/"
-        },
-        "offers": [
+            },
             {
                 "content": {
                     "ageRating": {
@@ -1602,6 +1703,37 @@
                                 "sandboxId": "cb87ac984c3c4c19b0a4e3e89048f187"
                             },
                             "purchaseType": "Purchase"
+                        },
+                        {
+                            "discount": {
+                                "discountAmountDisplay": "-34%",
+                                "discountEndDate": "2027-01-05T03:00:00.000Z",
+                                "originalPriceDisplay": "€4.49"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 2.96
+                            },
+                            "priceDisplay": "€2.96",
+                            "purchasePayload": {
+                                "offerId": "90df1295bca94a1f95df8b0b40285b54",
+                                "sandboxId": "cb87ac984c3c4c19b0a4e3e89048f187"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 4.49
+                            },
+                            "priceDisplay": "€4.49",
+                            "purchasePayload": {
+                                "offerId": "90df1295bca94a1f95df8b0b40285b54",
+                                "sandboxId": "cb87ac984c3c4c19b0a4e3e89048f187"
+                            },
+                            "purchaseType": "Purchase"
                         }
                     ],
                     "systemSpecs": {
@@ -1833,106 +1965,6 @@
                 },
                 "offerId": "811992aec5c3477b9ce33d95f250826d",
                 "sandboxId": "45b137b2ecd14e01a54b52e575f1632d"
-            },
-            {
-                "content": {
-                    "ageRating": {
-                        "ageGate": {
-                            "gate": "no-gate"
-                        },
-                        "ageRating": {
-                            "ageControl": 3,
-                            "contentDescriptors": [],
-                            "interactiveElements": [],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
-                            "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
-                            "title": "PEGI 3"
-                        },
-                        "ratingType": "AgeRating"
-                    },
-                    "attention": {
-                        "inAppPurchases": "None"
-                    },
-                    "catalogItemId": "bf310228a2054514b9ae6294028372e3",
-                    "categories": [
-                        "games",
-                        "games/edition",
-                        "games/edition/base"
-                    ],
-                    "mapping": {
-                        "slug": "calico-ios-868e00"
-                    },
-                    "media": {
-                        "appIcon": {
-                            "altText": "-",
-                            "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
-                            "imageType": "ProductIcon",
-                            "width": 512
-                        },
-                        "card16x9": {
-                            "altText": "Calico Offer",
-                            "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ke6vv.jpg",
-                            "imageType": "OfferImageWide",
-                            "width": 2560
-                        },
-                        "card3x4": {
-                            "altText": "Download Calico Offer",
-                            "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1yvrt.jpg",
-                            "imageType": "OfferImageTall",
-                            "width": 1200
-                        },
-                        "coverImage": {
-                            "altText": "-",
-                            "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png",
-                            "imageType": "coverImage",
-                            "width": 2560
-                        }
-                    },
-                    "purchase": [
-                        {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 4.49
-                            },
-                            "priceDisplay": "€4.49",
-                            "purchasePayload": {
-                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
-                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
-                            },
-                            "purchaseType": "Purchase"
-                        }
-                    ],
-                    "systemSpecs": {
-                        "applicationVersion": "2.1",
-                        "platform": "ios",
-                        "systemRequirements": [
-                            {
-                                "minimum": "1.56 GB",
-                                "requirementType": "InstallSize",
-                                "title": "Installation size"
-                            },
-                            {
-                                "minimum": "643 MB",
-                                "requirementType": "DownloadSize",
-                                "title": "Download size"
-                            },
-                            {
-                                "minimum": "12",
-                                "requirementType": "OS",
-                                "title": "OS version"
-                            }
-                        ]
-                    },
-                    "title": "Calico"
-                },
-                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
-                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
             },
             {
                 "content": {
@@ -5529,22 +5561,20 @@
                             "gate": "no-gate"
                         },
                         "ageRating": {
-                            "ageControl": 12,
-                            "contentDescriptors": [
-                                "Moderate Violence"
-                            ],
+                            "ageControl": 3,
+                            "contentDescriptors": [],
                             "interactiveElements": [],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-12_436x530-0cd1f06607086f3cc1bc2b8643f21b0a",
-                            "title": "PEGI 12"
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
                         },
                         "ratingType": "AgeRating"
                     },
                     "attention": {
-                        "inAppPurchases": "MaybeIncludesInAppPurchases"
+                        "inAppPurchases": "None"
                     },
-                    "catalogItemId": "9a70ec801d78403ba718da7c787b2c6c",
+                    "catalogItemId": "bf310228a2054514b9ae6294028372e3",
                     "categories": [
                         "freegames",
                         "games",
@@ -5552,77 +5582,95 @@
                         "games/edition/base"
                     ],
                     "mapping": {
-                        "slug": "the-dark-meadow-ios-ec424d"
+                        "slug": "calico-ios-868e00"
                     },
                     "media": {
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-icon-nrxce.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
                         "card16x9": {
-                            "altText": "The Dark Meadow Offer",
+                            "altText": "Calico Offer",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-1t91t.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ke6vv.jpg",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
-                            "altText": "Download The Dark Meadow Offer",
+                            "altText": "Download Calico Offer",
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-fv08o.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1yvrt.jpg",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
                         "coverImage": {
                             "altText": "-",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/1d79a8227c68478ea352388d00bd7192/the-dark-meadow-op7aj.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png",
                             "imageType": "coverImage",
                             "width": 2560
                         }
                     },
                     "purchase": [
                         {
+                            "discount": {
+                                "discountAmountDisplay": "-100%",
+                                "discountEndDate": "2026-12-31T16:00:00.000Z",
+                                "originalPriceDisplay": "€4.49"
+                            },
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
                                 "decimalPrice": 0
                             },
                             "purchasePayload": {
-                                "offerId": "59a231ed4c69473aad44e93d2b984ad1",
-                                "sandboxId": "83a179f69bab4e2c83b8fc9b09c23f07"
+                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
+                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
                             },
                             "purchaseType": "Claim"
+                        },
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 4.49
+                            },
+                            "priceDisplay": "€4.49",
+                            "purchasePayload": {
+                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
+                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
+                            },
+                            "purchaseType": "Purchase"
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "4.23.56",
+                        "applicationVersion": "2.1",
                         "platform": "ios",
                         "systemRequirements": [
                             {
-                                "minimum": "873 MB",
+                                "minimum": "1.56 GB",
                                 "requirementType": "InstallSize",
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "570 MB",
+                                "minimum": "643 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "15.6",
+                                "minimum": "12",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
                         ]
                     },
-                    "title": "The Dark Meadow"
+                    "title": "Calico"
                 },
-                "offerId": "59a231ed4c69473aad44e93d2b984ad1",
-                "sandboxId": "83a179f69bab4e2c83b8fc9b09c23f07"
+                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
+                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
             }
         ],
         "size": "large",
@@ -7834,6 +7882,37 @@
                         }
                     },
                     "purchase": [
+                        {
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 2.69
+                            },
+                            "priceDisplay": "€2.69",
+                            "purchasePayload": {
+                                "offerId": "8011852d705048e18a28a3a820806d19",
+                                "sandboxId": "c7e46cce751b40b6937e878abd0fc531"
+                            },
+                            "purchaseType": "Purchase"
+                        },
+                        {
+                            "discount": {
+                                "discountAmountDisplay": "-34%",
+                                "discountEndDate": "2027-01-05T03:00:00.000Z",
+                                "originalPriceDisplay": "€2.69"
+                            },
+                            "offerLifecycleState": "Release",
+                            "price": {
+                                "currencyCode": "EUR",
+                                "decimalPrice": 1.77
+                            },
+                            "priceDisplay": "€1.77",
+                            "purchasePayload": {
+                                "offerId": "8011852d705048e18a28a3a820806d19",
+                                "sandboxId": "c7e46cce751b40b6937e878abd0fc531"
+                            },
+                            "purchaseType": "Purchase"
+                        },
                         {
                             "offerLifecycleState": "Release",
                             "price": {
