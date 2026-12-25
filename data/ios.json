@@ -1692,19 +1692,6 @@
                     },
                     "purchase": [
                         {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 4.49
-                            },
-                            "priceDisplay": "€4.49",
-                            "purchasePayload": {
-                                "offerId": "90df1295bca94a1f95df8b0b40285b54",
-                                "sandboxId": "cb87ac984c3c4c19b0a4e3e89048f187"
-                            },
-                            "purchaseType": "Purchase"
-                        },
-                        {
                             "discount": {
                                 "discountAmountDisplay": "-34%",
                                 "discountEndDate": "2027-01-05T03:00:00.000Z",
@@ -7882,19 +7869,6 @@
                         }
                     },
                     "purchase": [
-                        {
-                            "offerLifecycleState": "Release",
-                            "price": {
-                                "currencyCode": "EUR",
-                                "decimalPrice": 2.69
-                            },
-                            "priceDisplay": "€2.69",
-                            "purchasePayload": {
-                                "offerId": "8011852d705048e18a28a3a820806d19",
-                                "sandboxId": "c7e46cce751b40b6937e878abd0fc531"
-                            },
-                            "purchaseType": "Purchase"
-                        },
                         {
                             "discount": {
                                 "discountAmountDisplay": "-34%",
