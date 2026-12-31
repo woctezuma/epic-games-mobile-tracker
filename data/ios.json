@@ -615,56 +615,54 @@
                             "gate": "no-gate"
                         },
                         "ageRating": {
-                            "ageControl": 12,
-                            "contentDescriptors": [
-                                "Moderate Violence"
-                            ],
+                            "ageControl": 3,
+                            "contentDescriptors": [],
                             "interactiveElements": [],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
                             "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-12_436x530-0cd1f06607086f3cc1bc2b8643f21b0a",
-                            "title": "PEGI 12"
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
+                            "title": "PEGI 3"
                         },
                         "ratingType": "AgeRating"
                     },
                     "attention": {
                         "inAppPurchases": "None"
                     },
-                    "catalogItemId": "45e195d3f5bb4efa9adebce9efa95816",
+                    "catalogItemId": "bf310228a2054514b9ae6294028372e3",
                     "categories": [
-                        "games/edition/base",
+                        "games",
                         "games/edition",
-                        "games"
+                        "games/edition/base"
                     ],
                     "mapping": {
-                        "slug": "mark-of-the-deep-ios-71e9d1"
+                        "slug": "calico-ios-868e00"
                     },
                     "media": {
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-icon-oowhl.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
                         "card16x9": {
-                            "altText": "Mark of the Deep Offer",
+                            "altText": "Calico Offer",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1vlnv.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ke6vv.jpg",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
-                            "altText": "Download Mark of the Deep Offer",
+                            "altText": "Download Calico Offer",
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-3qst5.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1yvrt.jpg",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
                         "coverImage": {
                             "altText": "-",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1iafv.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png",
                             "imageType": "coverImage",
                             "width": 2560
                         }
@@ -674,41 +672,41 @@
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
-                                "decimalPrice": 19.5
+                                "decimalPrice": 4.49
                             },
-                            "priceDisplay": "€19.50",
+                            "priceDisplay": "€4.49",
                             "purchasePayload": {
-                                "offerId": "16154260a0ba4162aed9acc16753a187",
-                                "sandboxId": "3d6441ab9d4246208bc97d7babf664b5"
+                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
+                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
                             },
                             "purchaseType": "Purchase"
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "2.2.1",
+                        "applicationVersion": "2.1",
                         "platform": "ios",
                         "systemRequirements": [
                             {
-                                "minimum": "1.5 GB",
+                                "minimum": "1.56 GB",
                                 "requirementType": "InstallSize",
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "1.44 GB",
+                                "minimum": "643 MB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "15",
+                                "minimum": "12",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
                         ]
                     },
-                    "title": "Mark of the Deep"
+                    "title": "Calico"
                 },
-                "offerId": "16154260a0ba4162aed9acc16753a187",
-                "sandboxId": "3d6441ab9d4246208bc97d7babf664b5"
+                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
+                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
             },
             {
                 "content": {
@@ -5548,55 +5546,57 @@
                             "gate": "no-gate"
                         },
                         "ageRating": {
-                            "ageControl": 3,
-                            "contentDescriptors": [],
+                            "ageControl": 12,
+                            "contentDescriptors": [
+                                "Moderate Violence"
+                            ],
                             "interactiveElements": [],
-                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_3_192_192x192-490b93ddf59fb4ac1148d1eb9083626a",
+                            "ratingImage": "https://cdn1.epicgames.com/gameRating/gameRating/PEGI_12_192_192x192-afa4df43f131bc83eb380ccf22f8d904",
                             "ratingSystem": "PEGI",
-                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-3_435x530-c931ab5bb4eb190f6e8e542081c49dc4",
-                            "title": "PEGI 3"
+                            "rectangularRatingImage": "https://cdn1.epicgames.com/salesEvent/salesEvent/PEGI-12_436x530-0cd1f06607086f3cc1bc2b8643f21b0a",
+                            "title": "PEGI 12"
                         },
                         "ratingType": "AgeRating"
                     },
                     "attention": {
                         "inAppPurchases": "None"
                     },
-                    "catalogItemId": "bf310228a2054514b9ae6294028372e3",
+                    "catalogItemId": "45e195d3f5bb4efa9adebce9efa95816",
                     "categories": [
                         "freegames",
-                        "games",
+                        "games/edition/base",
                         "games/edition",
-                        "games/edition/base"
+                        "games"
                     ],
                     "mapping": {
-                        "slug": "calico-ios-868e00"
+                        "slug": "mark-of-the-deep-ios-71e9d1"
                     },
                     "media": {
                         "appIcon": {
                             "altText": "-",
                             "height": 512,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-icon-1eg91.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-icon-oowhl.png",
                             "imageType": "ProductIcon",
                             "width": 512
                         },
                         "card16x9": {
-                            "altText": "Calico Offer",
+                            "altText": "Mark of the Deep Offer",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-ke6vv.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1vlnv.jpg",
                             "imageType": "OfferImageWide",
                             "width": 2560
                         },
                         "card3x4": {
-                            "altText": "Download Calico Offer",
+                            "altText": "Download Mark of the Deep Offer",
                             "height": 1600,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-1yvrt.jpg",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-3qst5.png",
                             "imageType": "OfferImageTall",
                             "width": 1200
                         },
                         "coverImage": {
                             "altText": "-",
                             "height": 1440,
-                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/43285119b51e47008dd3e8cfa0f6b3e7/calico-r7ay8.png",
+                            "imageSrc": "https://cdn1.epicgames.com/spt-assets/83a240506a884c10ad8fb99694e57a0d/mark-of-the-deep-1iafv.jpg",
                             "imageType": "coverImage",
                             "width": 2560
                         }
@@ -5605,8 +5605,8 @@
                         {
                             "discount": {
                                 "discountAmountDisplay": "-100%",
-                                "discountEndDate": "2026-12-31T16:00:00.000Z",
-                                "originalPriceDisplay": "€4.49"
+                                "discountEndDate": "2027-01-07T16:00:00.000Z",
+                                "originalPriceDisplay": "€19.50"
                             },
                             "offerLifecycleState": "Release",
                             "price": {
@@ -5614,8 +5614,8 @@
                                 "decimalPrice": 0
                             },
                             "purchasePayload": {
-                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
-                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
+                                "offerId": "16154260a0ba4162aed9acc16753a187",
+                                "sandboxId": "3d6441ab9d4246208bc97d7babf664b5"
                             },
                             "purchaseType": "Claim"
                         },
@@ -5623,41 +5623,41 @@
                             "offerLifecycleState": "Release",
                             "price": {
                                 "currencyCode": "EUR",
-                                "decimalPrice": 4.49
+                                "decimalPrice": 19.5
                             },
-                            "priceDisplay": "€4.49",
+                            "priceDisplay": "€19.50",
                             "purchasePayload": {
-                                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
-                                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
+                                "offerId": "16154260a0ba4162aed9acc16753a187",
+                                "sandboxId": "3d6441ab9d4246208bc97d7babf664b5"
                             },
                             "purchaseType": "Purchase"
                         }
                     ],
                     "systemSpecs": {
-                        "applicationVersion": "2.1",
+                        "applicationVersion": "2.2.1",
                         "platform": "ios",
                         "systemRequirements": [
                             {
-                                "minimum": "1.56 GB",
+                                "minimum": "1.5 GB",
                                 "requirementType": "InstallSize",
                                 "title": "Installation size"
                             },
                             {
-                                "minimum": "643 MB",
+                                "minimum": "1.44 GB",
                                 "requirementType": "DownloadSize",
                                 "title": "Download size"
                             },
                             {
-                                "minimum": "12",
+                                "minimum": "15",
                                 "requirementType": "OS",
                                 "title": "OS version"
                             }
                         ]
                     },
-                    "title": "Calico"
+                    "title": "Mark of the Deep"
                 },
-                "offerId": "4a9e3a44a5f6484787e2a130af94d383",
-                "sandboxId": "92e8ff0ca9bb421c831dc0f6fc8ef54d"
+                "offerId": "16154260a0ba4162aed9acc16753a187",
+                "sandboxId": "3d6441ab9d4246208bc97d7babf664b5"
             }
         ],
         "size": "large",
