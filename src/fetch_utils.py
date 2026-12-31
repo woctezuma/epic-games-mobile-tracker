@@ -1,9 +1,12 @@
 import json
 import os
 import time
+from typing import Protocol
 
 import cloudscraper
 import requests
+from curl_cffi import requests as curl_requests
+from curl_cffi.requests.errors import CurlError
 
 from src.constants import BASE_URL, DEFAULT_COUNTRY, PLATFORMS, START_INDEX
 from src.disk_utils import get_save_name, save_data_to_disk
@@ -12,6 +15,63 @@ from src.trim_utils import remove_noisy_values
 REQUEST_TIMEOUT_IN_SECONDS = 30
 MAX_ATTEMPTS = 3
 RETRY_DELAY_IN_SECONDS = 5
+CURL_IMPERSONATE_TARGET = "chrome"
+
+
+class FetchResponse(Protocol):
+    @property
+    def content(self) -> bytes: ...
+
+    def raise_for_status(self) -> None: ...
+
+
+class Scraper(Protocol):
+    def get(
+        self,
+        url: str,
+        params: dict[str, str],
+        timeout: int,
+    ) -> FetchResponse: ...
+
+
+class CurlCffiScraper:
+    def __init__(self) -> None:
+        self._session = curl_requests.Session(impersonate=CURL_IMPERSONATE_TARGET)
+
+    def get(
+        self,
+        url: str,
+        params: dict[str, str],
+        timeout: int,
+    ) -> FetchResponse:
+        return self._session.get(url=url, params=params, timeout=timeout)
+
+
+class FallbackScraper:
+    def __init__(self, scrapers: list[Scraper]) -> None:
+        self._scrapers = scrapers
+
+    def get(
+        self,
+        url: str,
+        params: dict[str, str],
+        timeout: int,
+    ) -> FetchResponse:
+        last_error: Exception | None = None
+        for scraper in self._scrapers:
+            try:
+                response = scraper.get(url=url, params=params, timeout=timeout)
+                response.raise_for_status()
+            except (requests.RequestException, CurlError) as e:
+                last_error = e
+            else:
+                return response
+        msg = f"All {len(self._scrapers)} scrapers failed for {url}"
+        raise RuntimeError(msg) from last_error
+
+
+def create_scraper() -> Scraper:
+    return FallbackScraper([CurlCffiScraper(), cloudscraper.create_scraper()])
 
 
 def get_default_params(platform: str, start_index: int = START_INDEX) -> dict[str, str]:
@@ -27,7 +87,7 @@ def get_default_params(platform: str, start_index: int = START_INDEX) -> dict[st
 
 def fetch_data_once(
     params: dict[str, str],
-    scraper: cloudscraper.CloudScraper,
+    scraper: Scraper,
 ) -> tuple[list, dict]:
     try:
         response = scraper.get(
@@ -40,7 +100,7 @@ def fetch_data_once(
         parsed_response = json.loads(text)
         data = parsed_response["data"]
         paging = parsed_response["paging"]
-    except (requests.RequestException, ValueError, KeyError) as e:
+    except (requests.RequestException, CurlError, ValueError, KeyError) as e:
         msg = f"Request to {BASE_URL} with params {params} failed: {e}"
         raise RuntimeError(msg) from e
     else:
@@ -50,10 +110,10 @@ def fetch_data_once(
 def fetch_data_for_platform_and_start_index(
     platform: str,
     start_index: int,
-    scraper: cloudscraper.CloudScraper | None = None,
+    scraper: Scraper | None = None,
 ) -> tuple[list, dict]:
     if scraper is None:
-        scraper = cloudscraper.create_scraper()
+        scraper = create_scraper()
 
     params = get_default_params(platform, start_index)
 
@@ -79,12 +139,12 @@ def fetch_data_for_platform_and_start_index(
 
 def fetch_data_for_platform(
     platform: str,
-    scraper: cloudscraper.CloudScraper | None = None,
+    scraper: Scraper | None = None,
     *,
     save_to_disk: bool = True,
 ) -> list:
     if scraper is None:
-        scraper = cloudscraper.create_scraper()
+        scraper = create_scraper()
 
     start_index = START_INDEX
     print(f"Fetching data for {platform} starting at index {start_index}")
@@ -125,7 +185,7 @@ def fetch_data_for_platform(
 
 
 def fetch_data_for_every_platform() -> list:
-    scraper = cloudscraper.create_scraper()
+    scraper = create_scraper()
     all_data = []
     for platform in PLATFORMS:
         new_data = fetch_data_for_platform(platform, scraper)
