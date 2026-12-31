@@ -1,7 +1,6 @@
 import json
 from typing import cast
 
-import cloudscraper
 import pytest
 import requests
 
@@ -63,8 +62,56 @@ def make_payload() -> dict:
     return {"data": [{"id": 1}], "paging": {"start": 0, "count": 10, "total": 1}}
 
 
-def as_scraper(fake: FakeScraper) -> cloudscraper.CloudScraper:
-    return cast("cloudscraper.CloudScraper", fake)
+def as_scraper(fake: FakeScraper) -> fetch_utils.Scraper:
+    return cast("fetch_utils.Scraper", fake)
+
+
+def test_fallback_scraper_returns_first_success() -> None:
+    first = FakeScraper([FakeResponse(make_payload())])
+    second = FakeScraper([FakeResponse(make_payload())])
+    scraper = fetch_utils.FallbackScraper([as_scraper(first), as_scraper(second)])
+
+    response = scraper.get(url="https://example.com", params={}, timeout=1)
+
+    assert response.content == json.dumps(make_payload()).encode("utf-8")
+    assert first.calls == 1
+    assert second.calls == 0
+
+
+def test_fallback_scraper_falls_back_on_http_error() -> None:
+    first = FakeScraper([FakeResponse({}, ok=False)])
+    second = FakeScraper([FakeResponse(make_payload())])
+    scraper = fetch_utils.FallbackScraper([as_scraper(first), as_scraper(second)])
+
+    response = scraper.get(url="https://example.com", params={}, timeout=1)
+
+    assert response.content == json.dumps(make_payload()).encode("utf-8")
+    assert first.calls == 1
+    assert second.calls == 1
+
+
+def test_fallback_scraper_falls_back_on_connection_error() -> None:
+    first = FakeScraper([requests.ConnectionError("boom")])
+    second = FakeScraper([FakeResponse(make_payload())])
+    scraper = fetch_utils.FallbackScraper([as_scraper(first), as_scraper(second)])
+
+    response = scraper.get(url="https://example.com", params={}, timeout=1)
+
+    assert response.content == json.dumps(make_payload()).encode("utf-8")
+    assert first.calls == 1
+    assert second.calls == 1
+
+
+def test_fallback_scraper_raises_when_all_scrapers_fail() -> None:
+    first = FakeScraper([requests.ConnectionError("boom")])
+    second = FakeScraper([FakeResponse({}, ok=False)])
+    scraper = fetch_utils.FallbackScraper([as_scraper(first), as_scraper(second)])
+
+    with pytest.raises(RuntimeError, match="scrapers failed"):
+        scraper.get(url="https://example.com", params={}, timeout=1)
+
+    assert first.calls == 1
+    assert second.calls == 1
 
 
 def test_get_default_params_uses_default_country() -> None:
@@ -152,7 +199,7 @@ def test_fetch_every_platform_propagates_platform_failure(
             raise RuntimeError(msg)
         return [{"platform": platform}]
 
-    monkeypatch.setattr(fetch_utils.cloudscraper, "create_scraper", lambda: object())
+    monkeypatch.setattr(fetch_utils, "create_scraper", lambda: object())
     monkeypatch.setattr(fetch_utils, "fetch_data_for_platform", fake_fetch)
 
     with pytest.raises(RuntimeError, match="iOS failed"):
